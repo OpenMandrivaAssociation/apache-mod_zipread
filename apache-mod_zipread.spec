@@ -6,7 +6,7 @@
 Summary:	DSO module for the apache web server
 Name:		apache-%{mod_name}
 Version:	0.1
-Release:	16
+Release:	17
 Group:		System/Servers
 License:	GPL
 URL:		https://modzipread.sourceforge.net/
